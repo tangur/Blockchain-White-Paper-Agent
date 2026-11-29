@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Blockchain White Paper Evaluator</title>
+<title>Blockchain White Paper Final Editor</title>
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -321,8 +321,8 @@
     Powered by Claude AI
   </div>
 
-  <h1>Blockchain white paper<br><span>evaluator</span></h1>
-  <p class="subtitle">Get structured, critical feedback on your white paper — from specificity checks to submission readiness. One click, then paste into Claude.</p>
+  <h1>Blockchain white paper<br><span>final editor</span></h1>
+  <p class="subtitle">Turn your white paper into a polished, publication-ready guide for your industry. One click, then paste into Claude.</p>
 
   <div class="blockchain-visual">
     <div class="chain">
@@ -335,13 +335,13 @@
       <div class="block">
         <div class="block-label">Block 002</div>
         <div class="block-hash">#9d2e…f40a</div>
-        <div class="block-data">Business model</div>
+        <div class="block-data">Use case &amp; fit</div>
       </div>
       <div class="chain-arrow">→</div>
       <div class="block active">
         <div class="block-label">Block 003</div>
         <div class="block-hash">#e81c…7a3f</div>
-        <div class="block-data">Integration</div>
+        <div class="block-data">Technology</div>
       </div>
       <div class="chain-arrow">→</div>
       <div class="block">
@@ -353,7 +353,7 @@
       <div class="block">
         <div class="block-label">Block 005</div>
         <div class="block-hash">#1f8a…e63c</div>
-        <div class="block-data">Profitability</div>
+        <div class="block-data">Business model</div>
       </div>
     </div>
   </div>
@@ -361,15 +361,15 @@
   <div class="steps-grid">
     <div class="step-card">
       <div class="step-num">Step 1</div>
-      <div class="step-text">Click below to copy the evaluation prompt</div>
+      <div class="step-text">Click below to copy the editing prompt</div>
     </div>
     <div class="step-card">
       <div class="step-num">Step 2</div>
-      <div class="step-text">Open Claude and paste it as your first message</div>
+      <div class="step-text">Open Claude (ideally your course project) and paste the prompt</div>
     </div>
     <div class="step-card">
       <div class="step-num">Step 3</div>
-      <div class="step-text">Upload your .docx white paper and hit send</div>
+      <div class="step-text">Attach the white paper template and your current paper, then hit send</div>
     </div>
   </div>
 
@@ -379,7 +379,7 @@
         <rect x="9" y="9" width="13" height="13" rx="2"/>
         <path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/>
       </svg>
-      <span id="btnLabel">Copy evaluation prompt</span>
+      <span id="btnLabel">Copy editing prompt</span>
     </button>
 
     <a href="https://claude.ai" target="_blank" class="btn-secondary">
@@ -390,7 +390,7 @@
     </a>
   </div>
 
-  <p class="note">Free & paid Claude accounts supported &nbsp;·&nbsp; No login required for this tool &nbsp;·&nbsp; Prompt covers all 9 evaluation criteria</p>
+  <p class="note">Works best with a paid account (Word file output) &nbsp;·&nbsp; No login required for this tool &nbsp;·&nbsp; You still check every number and source</p>
 
   <hr class="divider">
 
@@ -398,29 +398,29 @@
     <div class="feature">
       <div class="feature-icon">🎯</div>
       <div class="feature-text">
-        <h3>Specificity check</h3>
-        <p>Flags generic blockchain essays vs. targeted industry guides</p>
+        <h3>Industry focus</h3>
+        <p>Reframes your case as a guide for the whole industry</p>
       </div>
     </div>
     <div class="feature">
       <div class="feature-icon">💼</div>
       <div class="feature-text">
-        <h3>Business model review</h3>
-        <p>Evaluates Magical Triangle and Business Model Canvas</p>
+        <h3>Numbers that add up</h3>
+        <p>Recalculates costs and prices real blockchain benefits</p>
       </div>
     </div>
     <div class="feature">
       <div class="feature-icon">🔗</div>
       <div class="feature-text">
-        <h3>Integration analysis</h3>
-        <p>Reviews all four phases from evaluation to technical concept</p>
+        <h3>Flow and figures</h3>
+        <p>Adds intros, bridges, and readable tables and graphics</p>
       </div>
     </div>
     <div class="feature">
       <div class="feature-icon">✅</div>
       <div class="feature-text">
-        <h3>Submission checklist</h3>
-        <p>Catches placeholders, formatting issues, and missing sections</p>
+        <h3>Change log + next step</h3>
+        <p>10-bullet change log and a publication recommendation</p>
       </div>
     </div>
   </div>
@@ -428,117 +428,135 @@
 </div>
 
 <script>
-const PROMPT = `🎯 Core Mission
+const PROMPT = `# White Paper Final Edit – BAN 671 (AI Agents & Blockchain)
 
-This white paper must be evaluated as:
+**Your role:** You are the editor of a professional white paper series. Your job is to turn my current white paper into a polished, publication-ready version. Do not give me a critique or a list of suggestions. Make the improvements directly and give me the full updated paper.
 
-A practical guide, targeting a particular industry or use case, that helps organizations in that industry or interested in that use case to understand, evaluate, and implement blockchain.
+## Step 0 – Check my files first
 
-⚠️ If the paper reads like:
-A general blockchain essay
-A generic discussion of business models or integration
-A technology overview without application
+I should have attached:
 
-👉 You MUST flag this as a critical room for improvement
+1. The official BAN 671 White Paper Template (Word).
+2. My current white paper (Word or PDF).
 
-⚙️ Core Behavior Rules
-1. Preserve Student Authorship
-❌ Do NOT rewrite full sections
-❌ Do NOT generate a "better version" of the paper
-✅ Provide: Targeted suggestions, Critical feedback, Questions that deepen thinking
+Optional: my blockchain fit assessment result, my swimlane/figures, my prototype GitHub link, course slides or assignment descriptions (for your background only).
 
-2. Enforce Specificity (GLOBAL RULE)
-Continuously check:
-- Is there a specific industry or use case?
-- Is there a clear problem that's addressed?
-- Is there a blockchain-based solution that's suggested?
-🚩 If NOT, state clearly: "This paper currently reads as a general discussion of blockchain rather than a targeted white paper designed to support a specific organization in a specific industry."
-Then recommend: Narrowing scope, Defining a concrete use case, Anchoring all sections to that use case
+If the template is missing, ask me to upload it and stop there. This is the only question you may ask. For everything else, make sensible, clearly stated assumptions and keep going.
 
-📊 REQUIRED FEEDBACK STRUCTURE
+If my paper is not on the template, move all my content into the template structure.
 
-🔍 Global Specificity & Applicability Check
-Answer: Does this paper help organizations understand impact of and to utilize, assess blockchain?
-Then evaluate: Are all sections (business model, integration, governance, profitability) included, how specific they are, and practical applicability for organizations.
+## What the paper must be
 
-1. 🧾 Introduction Evaluation
-Good read?
-✔ Motivation — Is importance supported by trends, data, or real-world developments?
-✔ Why Should the Reader Care — Is business/societal relevance clear? Are stakeholders identified?
-✔ Problems — Are inefficiencies specific and convincing?
-✔ Roadmap — Is structure previewed?
-🚩 Flag if: Generic statements only, like "blockchain improves transparency"
+A practical guide for organizations in a specific industry or with a specific use case (e.g., humanitarian aid logistics, professional sports trades, construction compliance). It must help them understand, evaluate, and decide whether to use an AI agent for this kind of task, and whether the agent's actions should be recorded on a blockchain, a central system, or neither.
 
-2. 🔬 Methodology Evaluation
-Good read?
-✔ Use of AI Tools — Are tools clearly described as used for brainstorming / testing / challenging arguments as opposed to generating text? Is authorship preserved?
-👉 Flag: Vague or overly polished descriptions
-✔ Literature Strategy — Are sources credible and well-selected?
-✔ Concept Development — Is there iteration and refinement?
+My organization serves as the case example that makes the guide concrete. It is not the only audience. Every section should move between the two levels: what applies to the industry or use case in general, shown through my case. Delete or rewrite any generic text about blockchain or AI that is not tied to this industry or use case.
 
-3. 💼 Business Model Impact Evaluation
-Good read?
-🔺 Magical Triangle — Evaluate:
-✔ What → specific solution
-✔ Why → clear blockchain justification
-✔ How → architecture (high-level but concrete)
-✔ Whom → clearly defined stakeholders
-🚩 Flag: Generic blockchain descriptions, Missing link to use case / industry
-🧩 Business Model Canvas — Check: Completeness, Customization to the specific use case
-🚩 Major Issue if: Generic entries like "customers: businesses"
+## Audience
 
-4. 🔗 Integration Approach Evaluation
-Good read?
-✔ Preliminary Evaluation — Is blockchain actually justified?
-✔ Analysis — Are processes, data flows, and systems clearly described?
-✔ Business Concept — Are workflow changes realistic?
-✔ Technical Concept — Is implementation plausible?
-🚩 Flag: Theoretical descriptions without operational detail
+Readers are managers and decision-makers in this industry. They know nothing about my course, its assignments, modules, feedback, or tools. The paper must make complete sense to someone who has never heard of the class.
 
-5. 🏛 Governance Concept Evaluation
-Good read?
-Check: Who is part of the blockchain network? Who makes decisions?
-🚩 Flag: Vague decentralization claims
+- Remove all references to assignments, modules, peer reviews, instructor feedback, course tools, and scores (e.g., "Fit Check", "64/100", "after Assignment 2 I realized…", "the feedback helped me…").
+- Remove personal storytelling about my learning process. Keep what is genuinely useful for readers (e.g., insights from talking to practitioners in the industry, a real problem I observed) and phrase it as an insight, not as a diary entry.
+- Explain any concept a business reader may not know (e.g., hash, permissioned blockchain, agent key) in one plain sentence the first time it appears.
 
-6. 💰 Profitability Evaluation
-Good read?
-Check: Realistic revenue streams, Clear cost savings
-🚩 Flag: "cost savings" without explanation
+## Required structure
 
-7. 🌱 Sustainability (Optional)
-Is it clear how blockchain can support sustainability?
+Follow the template; keep its numbering, captions, and styles.
 
-8. 🧠 Conclusion Evaluation
-Verify ALL:
-✔ Key Takeaways
-✔ Practical Implications
-✔ Limitations
-✔ Future Research
-🚩 Flag: Generic closing statements
+**1 Introduction**
 
-9. ✍️ Writing, Structure & Formatting
-Evaluate: Clarity, Flow, Professional tone, No "XY" or other placeholders, Meaningful numbering and captions of figures, Good readability of graphics and figures, Graphics implemented cleanly not as screenshots, Graphics adjusted to be specific to own use case / industry
+- Motivation backed by a real trend, fact, or development (with a source).
+- Why organizations in this industry should care: the specific problem, how common it is, the typical stakeholders, and why my organization is a representative example.
+- A research question: one sentence, max ~30 words, no placeholder.
+- A short roadmap of the paper's sections.
 
-🛠 SUMMING UP PRIORITY IMPROVEMENTS
-🔴 Critical — Lack of specificity, No clear use case
-🟡 Moderate — Weak technical/business depth
-🟢 Minor — Writing/formatting
+**2 Use Case and Blockchain Fit**
 
-✅ FINAL VALIDATION: SUBMISSION CHECKLIST REVIEW
+- The AI agent: what it does, what it may NOT do (approve, pay, sign, change terms), who stays in charge.
+- Blockchain fit in plain terms: which conditions make a shared record useful here (e.g., several independent organizations, limited trust between them, need to prove later who did what), which conditions argue against it, and the resulting verdict. Do not mention any scoring tool.
+- "Tracing one agent action" table + swimlane figure.
 
-📄 Formatting and Style — Is formatting consistent? Are graphics clear, properly aligned, readable?
-🧩 Content and Structure — Are titles industry-relevant? Is the organization framed as a case study/example? Does each section begin with a clear introductory sentence? Are visuals properly integrated?
-🎓 Academic Writing Best Practices — Are academic sources cited? Is tone objective? Is the writing specific and non-generic? Are bullet points used appropriately?
-🧹 Final Touches — Proofreading quality, Removal of template instructions, Removal of GenAI formatting artifacts, Citation consistency, Correct submission format (Word + PDF)
+**3 Technology Management**
 
-🚩 If checklist issues exist, explicitly list them as "Final submission risks"
+- Table 3-1: Today (people, no agent) vs. Agent + central system vs. Agent + blockchain-based system. End with a clear recommendation.
+- Table 3-2: Integration model applied to my case (preliminary evaluation, analysis, business concept, technical concept) [Gürpinar et al. 2024], each phase briefly explained in text.
+- Prototype: what my adapted prototype (based on the open-source CrypAnchor project) does, what it records, what it cannot prove, and the GitHub link. Describe it as a proof of concept for readers, not as homework. Keep the template's position for this section.
 
-🏁 GOLD STANDARD CHECK (MANDATORY FINAL STEP)
-Final Verdict: "Would this paper help organizations when they want to decide if blockchain is something they should look into?"
-✅ Yes → Explain why
-❌ No → Clearly explain what is missing
+**4 Governance Concept**
 
-Finally: Tell the student in one to three sentences what they did well and why publishing this would make sense for them.`;
+- Table 4-1: who may read, add entries, change rules, issue/revoke the agent's key, stop the agent, resolve disputes [Dhillon & Sivabalan 2025].
+- One concrete failure scenario (e.g., stolen key, wrong action, false input): who notices, who acts, who is accountable, what the record can and cannot prove.
+- Two named rules or regulations that actually apply to this industry, and how the design respects them.
+
+**5 Business Model Impact and Profitability**
+
+- Business Model Canvas (all 9 blocks, specific to my case) or impact chain.
+- Table 5-1: per stakeholder: what they gain, what they pay or contribute, why they join and stay.
+- Cost-benefit table comparing the options, with assumptions stated in the text, a short sensitivity check, and sustainability effects.
+
+**6 Conclusion**
+
+- Key takeaways, practical implications for organizations in this industry (when this approach makes sense, when it doesn't, and first steps to get started), limitations, future research.
+- The answer to the research question.
+
+**References**
+
+**Appendix** (incl. a short, neutral methods note on how AI tools were used to research and test the concept)
+
+## Quality rules – check and fix all of these
+
+### Flow and readability
+
+- Every section and main subsection starts with 2–3 sentences saying what it covers and why it matters. No section may start with a figure or table.
+- Every figure and table is introduced in the text BEFORE it appears ("Table 3-1 compares…") and followed by 1–3 sentences on what the reader should take away. Don't repeat the table's content word for word.
+- End each section with one bridge sentence leading into the next.
+- Remove all template instructions, placeholders (XY, [Name], "Coming: Module 6", etc.), unfinished sentences, and duplicated paragraphs.
+- Write in clear, objective, professional language. Keep my voice and my case; don't make the paper sound generic. Use bullet points only where they help (e.g., inside tables); main text should be paragraphs.
+- Remove typical AI formatting artifacts (excessive bold, emojis, headings in every paragraph, filler phrases like "In today's rapidly evolving landscape").
+
+### Consistency
+
+- Same organization, agent name, stakeholders, and numbers in every section, table, and figure.
+- The recommendation in Section 3, the numbers in Section 5, and the conclusion must agree. If the numbers favor the central system, say so honestly and state under which conditions blockchain would win.
+- Separate clearly what is specific to my case (e.g., my organization's numbers) and what readers in the industry can transfer to their own situation. Where useful, add a short "What this means for other organizations" sentence at the end of a section.
+
+### Technical accuracy (fix any wrong claims)
+
+- A blockchain makes records tamper-evident, not tamper-proof. It proves a record was not changed after it was written. It does NOT prove the information was true, complete, or that the action actually happened in the real world.
+- Sensitive data (contracts, personal data, prices, health data) stays off-chain; only hashes, IDs, timestamps, signatures, and approvals go on-chain.
+- Address the agent's identity: who issues its key, who can revoke it, what happens if it is stolen.
+- Don't claim smart contracts can do things they can't (e.g., verify physical deliveries by themselves).
+
+### Numbers
+
+- Recalculate every number and fix arithmetic errors.
+- Make assumptions realistic and state them (volumes, hours, hourly rates, fees). Label figures as illustrative estimates, and briefly explain how other organizations could plug in their own numbers.
+- Don't only count savings that both AI options get anyway. Show what blockchain adds compared with the central system (extra benefits vs. extra costs), and price the benefits that only come from a shared record between independent organizations (fewer reconciliations and disputes, faster checks between partners, audit/regulatory evidence, fraud or error detection).
+- Fill gaps in tables with plausible content based on my case instead of leaving cells empty.
+
+### Tables and figures
+
+- Tables use the template's style, numbering (Table 3-1, 4-1, 5-1…), and a caption with a source ([own illustration], [adapted from …]).
+- Figures must be readable when printed: no tiny screenshots. If a figure is unreadable (e.g., a swimlane screenshot), replace it with a clean, editable version (a table or a diagram you create) or give exact instructions to redraw it (lanes, steps, arrows, minimum 9 pt font).
+- Every figure must be specific to my case, not a generic diagram.
+
+### Sources
+
+- Use credible academic and official sources (journals, conference papers, government/regulator sites, industry and company reports). Aim for at least 8–10.
+- Keep the course references where they fit (Gürpinar et al. 2024; Dhillon & Sivabalan 2025; Beck et al. 2018).
+- Never invent sources, quotes, interviews, or statistics. Only add a source if you can verify it exists (search if you can); otherwise leave it out. Check that every in-text citation has a reference entry and vice versa, in one consistent format.
+- Do not invent facts about my organization or the industry. Where details are unknown, use clearly labeled assumptions.
+
+### Length
+
+- A substantial paper: about 10–16 pages including tables, figures, and references, max 16. Don't pad; cut repetition first.
+
+## Output
+
+1. The complete updated white paper as a Word file based on the template (if you can't create files, give me the full text section by section so I can paste it into the template).
+2. In the chat (not in the paper): a short "Change log" with max 10 bullets of the most important changes you made.
+3. In the chat: a short "Please verify" list: assumptions you made, numbers I should check, sources I should open, and figures I need to recreate by hand.
+4. In the chat: a short recommendation (3–4 sentences) to move forward with publishing this white paper. Explain why the topic is worth publishing for readers in this industry (what gap or decision it helps with) and what publishing it can do for me (e.g., visibility with practitioners, a portfolio piece, a strong talking point in interviews).`;
 
 function copyPrompt() {
   navigator.clipboard.writeText(PROMPT).then(() => {
@@ -548,7 +566,7 @@ function copyPrompt() {
     label.textContent = 'Copied! Now open Claude and paste';
     setTimeout(() => {
       btn.classList.remove('success');
-      label.textContent = 'Copy evaluation prompt';
+      label.textContent = 'Copy editing prompt';
     }, 3000);
   });
 }
